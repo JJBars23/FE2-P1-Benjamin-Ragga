@@ -1,0 +1,43 @@
+promp 1:
+diseñame una pagina en la que se presente un notebook llamado My WebOS,
+necesito que tenga el nombre del producto, una breve descripción,
+que sea un diseño simple y una presentacion del producto.
+
+se utilizo para dar obtener una pagina basica
+
+el resultado fue bueno
+
+
+promp 2:
+Ahora necesitoque mejores la apariencia de la pagina,
+necesito que le des una apariencia mas moderna y llamativa para el usuario con estilos mas trabajados,
+ademas necesito que logres una mejor distribución de la informacion y la imagen.
+
+se utilizo para darle una mejora visual  y agregar una imagen a la pagina. no fue del todo util ya
+que no cambio mucho pero incorporó correctamente la imagen
+
+promp 3:
+El producto necesita ser mejor explicado al usuario.
+Agrega nuevas secciones, como:
+características principales,
+beneficios del producto,
+especificaciones técnicas,
+posibles usos o ventajas frente a otros productos.
+
+este promp se utilizo para agregar caracteristicas del producto y mas información
+fue muy util ya que logro lo solicitado
+
+promp 4:
+El sitio será visualizado principalmente desde celulares.
+El diseño debe adaptarse a pantallas pequeñas,
+asegurar una buena legibilidad y
+evitar problemas de distribución o superposición.
+
+solo ayudo al ajuste de margen para diferentes dispositivos
+
+promp 5:
+Agrega una sección tipo comparativa,
+que incluya: características organizadas con diseño de tabla y que tenga
+al menos 2–3 atributos técnicos relevantes, una presentación clara y ordenada de la información.
+
+ayudo a agregar la tabla comparativa
